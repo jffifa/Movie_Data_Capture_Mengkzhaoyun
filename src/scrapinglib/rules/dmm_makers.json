@@ -1,0 +1,1053 @@
+{
+  "version": "2026.11.1",
+  "description": "Deterministic DMM/FANZA studio prefix metadata registry (maps label prefixes to DMM maker codes and distribution channels)",
+  "templates": {
+    "digital": "https://awsimgsrc.dmm.co.jp/pics_dig/digital/video/{cid}/{cid}pl.jpg",
+    "digital_legacy": "https://pics.dmm.co.jp/digital/video/{cid}/{cid}pl.jpg",
+    "mono": "https://pics.dmm.co.jp/mono/movie/adult/{cid}/{cid}pl.jpg",
+    "amateur": "https://awsimgsrc.dmm.co.jp/pics_dig/digital/amateur/{cid}/{cid}jp.jpg",
+    "amateur_legacy": "https://pics.dmm.co.jp/digital/amateur/{cid}/{cid}jp.jpg",
+    "digital_ps": "https://awsimgsrc.dmm.co.jp/pics_dig/digital/video/{cid}/{cid}ps.jpg",
+    "digital_legacy_ps": "https://pics.dmm.co.jp/digital/video/{cid}/{cid}ps.jpg",
+    "mono_ps": "https://pics.dmm.co.jp/mono/movie/adult/{cid}/{cid}ps.jpg",
+    "digital_jp1": "https://awsimgsrc.dmm.co.jp/pics_dig/digital/video/{cid}/{cid}jp-1.jpg",
+    "digital_legacy_jp1": "https://pics.dmm.co.jp/digital/video/{cid}/{cid}jp-1.jpg"
+  },
+  "separate_poster_rules": {
+    "ps_with_jp1_fallback_prefixes": [
+      "START",
+      "STARS",
+      "SDJS",
+      "SDDE",
+      "SDNM",
+      "SDMM",
+      "SDAB",
+      "SDAM",
+      "SDMF",
+      "SDTH",
+      "MSFH",
+      "KMHRS",
+      "KIRE"
+    ],
+    "ps_only_prefixes": [
+      "SDHS"
+    ],
+    "min_ps_content_length": 45000,
+    "min_jp1_content_length": 20000
+  },
+  "groups": {
+    "direct_digital": {
+      "maker_prefix": "",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "SONE",
+        "SNOS",
+        "ONED",
+        "SSIS",
+        "SSNI",
+        "SNIS",
+        "SOE",
+        "OFJE",
+        "SIVR",
+        "IPZZ",
+        "IPX",
+        "IPZ",
+        "IPTD",
+        "SUPD",
+        "IPVR",
+        "MIDV",
+        "MIDA",
+        "MIDE",
+        "MIDD",
+        "MIAA",
+        "MIAB",
+        "MIMK",
+        "MIRD",
+        "MIVR",
+        "MNGS",
+        "JUQ",
+        "JUR",
+        "ROE",
+        "JUL",
+        "JUSD",
+        "JUX",
+        "JUY",
+        "OBA",
+        "URE",
+        "ACHJ",
+        "NIYA",
+        "MDVR",
+        "CAWD",
+        "CAWB",
+        "KAVR",
+        "KWBD",
+        "ADN",
+        "RBK",
+        "SAME",
+        "SHKD",
+        "ATID",
+        "SSPD",
+        "EBWH",
+        "EBOD",
+        "EYAN",
+        "MKCK",
+        "JFB",
+        "JUFE",
+        "JUNY",
+        "NIMA",
+        "FPRE",
+        "MFYD",
+        "WAAA",
+        "WANZ",
+        "DASD",
+        "DASS",
+        "DAZD",
+        "HMN",
+        "HND",
+        "PRED",
+        "PGD",
+        "PBD",
+        "PRVR",
+        "PPPE",
+        "PPPD",
+        "MEYD",
+        "MDYD",
+        "BF",
+        "RKI",
+        "BLK",
+        "CJOD",
+        "MUDR",
+        "MUKD",
+        "MUKC",
+        "MVSD",
+        "MVG",
+        "NGOD",
+        "AVOP",
+        "SQTE",
+        "SORA",
+        "NPJS",
+        "HODV",
+        "OAE",
+        "HUNTA",
+        "HUNTB",
+        "HUNTC",
+        "HUNTD",
+        "ROYD",
+        "AARM",
+        "AQSH",
+        "ETQR",
+        "MMKZ",
+        "TPPN",
+        "SCOP",
+        "REAL",
+        "UMSO",
+        "MDTM",
+        "AUKG",
+        "AGAV",
+        "AGMX",
+        "ALDN",
+        "ANB",
+        "APAK",
+        "APGH",
+        "APKH",
+        "ARM",
+        "ASFB",
+        "ATYA",
+        "AUKS",
+        "AVSA",
+        "BAHP",
+        "BDA",
+        "BEB",
+        "BKD",
+        "BLOR",
+        "BMW",
+        "BNST",
+        "BONY",
+        "CEAD",
+        "CHIB",
+        "CKCK",
+        "CLUB",
+        "CND",
+        "CRPD",
+        "DDOB",
+        "DGL",
+        "DPMI",
+        "DVDMS",
+        "DVMM",
+        "DVRT",
+        "FBOS",
+        "FLVA",
+        "FSTU",
+        "GDTM",
+        "GQN",
+        "HALT",
+        "HETR",
+        "HJBB",
+        "HNTRZ",
+        "HSODA",
+        "HUBLK",
+        "JMD",
+        "JUFD",
+        "KAWD",
+        "KTB",
+        "KYMI",
+        "LULU",
+        "MADM",
+        "MADV",
+        "MANX",
+        "MASM",
+        "MDBK",
+        "MDON",
+        "MGMJ",
+        "MGMQ",
+        "MIAD",
+        "MIAE",
+        "MIBB",
+        "MIFD",
+        "MIGD",
+        "MIKR",
+        "MISM",
+        "MKON",
+        "MMNA",
+        "MOPP",
+        "MOPT",
+        "NAIAD",
+        "NDRA",
+        "NKKD",
+        "NNPJ",
+        "NSFS",
+        "NSPS",
+        "NTRH",
+        "OFES",
+        "OKSN",
+        "OMHD",
+        "OOWL",
+        "PFES",
+        "PKPD",
+        "PRST",
+        "PRWF",
+        "RBD",
+        "SKMN",
+        "SLAP",
+        "SMOK",
+        "SOJU",
+        "TAAK",
+        "TEAM",
+        "TEK",
+        "TIKB",
+        "TKSH",
+        "TSDS",
+        "TYOD",
+        "URKK",
+        "VAGU",
+        "VEC",
+        "VENU",
+        "VENX",
+        "VOD",
+        "YMDD",
+        "YMRK",
+        "ZUKO"
+      ]
+    },
+    "maker_1": {
+      "maker_prefix": "1",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "STARS",
+        "START",
+        "STAR",
+        "DLDSS",
+        "SDJS",
+        "SDDE",
+        "SDMU",
+        "SDNM",
+        "SDMM",
+        "SDAB",
+        "SDAM",
+        "SDMF",
+        "SDMT",
+        "SDHS",
+        "SDTH",
+        "MSFH",
+        "KMHRS",
+        "FSET",
+        "KIRE",
+        "FNS",
+        "FSDSS",
+        "FADSS",
+        "FLNS",
+        "FCH",
+        "DANDY",
+        "NHDTB",
+        "NHDTA",
+        "HBAD",
+        "IENF",
+        "IEP",
+        "SW",
+        "RCTD",
+        "RCT",
+        "SILK",
+        "GAR",
+        "MTALL",
+        "AKDL",
+        "BKYNB",
+        "DVDES",
+        "FCDSS",
+        "FTHTD",
+        "IESP",
+        "INDI",
+        "JERA",
+        "KUSE",
+        "MGOLD",
+        "MOON",
+        "NAMH",
+        "PIYO",
+        "SHH",
+        "STCV",
+        "SUN",
+        "SVFLA",
+        "SVMGM",
+        "SVVRT",
+        "TLDSP"
+      ]
+    },
+    "prestige_118_mono_only": {
+      "maker_prefix": "118",
+      "channels": [
+        "mono_raw",
+        "digital_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "ABF",
+        "ABW"
+      ]
+    },
+    "prestige_118": {
+      "maker_prefix": "118",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "ABP",
+        "ABS",
+        "ABN",
+        "ABG",
+        "CHN",
+        "TEM",
+        "TRE",
+        "YRH",
+        "MGT",
+        "DOCP",
+        "SGA",
+        "KBI",
+        "ONEZ",
+        "EDD",
+        "PPT",
+        "AKA",
+        "ESK",
+        "HAR",
+        "RAW",
+        "AMA",
+        "MAS",
+        "EVO",
+        "EZD",
+        "JOB",
+        "KUM",
+        "CHE",
+        "BXH",
+        "GS",
+        "PRD",
+        "PPP",
+        "INU",
+        "KRVS",
+        "SRS"
+      ]
+    },
+    "kmp_84": {
+      "maker_prefix": "84",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MKMP",
+        "KMHR",
+        "BAZX",
+        "MOGI",
+        "SABA",
+        "SUPA",
+        "OKAX",
+        "TOTK"
+      ]
+    },
+    "ibworks_504z": {
+      "maker_prefix": "504",
+      "cid_suffix": "z",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "IBW"
+      ]
+    },
+    "glory_quest_13": {
+      "maker_prefix": "13",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "GVH",
+        "GVG",
+        "RVG",
+        "OVG",
+        "SS"
+      ]
+    },
+    "planet_plus_h237": {
+      "maker_prefix": "h_237",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "NACR",
+        "HDKA",
+        "AMBI",
+        "AMBS",
+        "CLOT",
+        "CEMD",
+        "NACT",
+        "PKMS"
+      ]
+    },
+    "dream_ticket_24": {
+      "maker_prefix": "24",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "VDD",
+        "COD",
+        "UFD"
+      ]
+    },
+    "marrion_h618": {
+      "maker_prefix": "h_618",
+      "channels": [
+        "digital_padded",
+        "digital_legacy_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MKZ"
+      ]
+    },
+    "dmm_amateur": {
+      "maker_prefix": "",
+      "channels": [
+        "amateur_raw",
+        "digital_padded",
+        "mono_raw"
+      ],
+      "prefixes": [
+        "ANKK",
+        "SIRO",
+        "GANA",
+        "MIUM",
+        "LUXU",
+        "MAAN",
+        "NTK",
+        "ARA",
+        "JAC",
+        "OREC",
+        "KKNN",
+        "EROFC"
+      ]
+    },
+    "rebecca_h346": {
+      "maker_prefix": "h_346",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "REBD",
+        "REBDB"
+      ]
+    },
+    "center_village_h086": {
+      "maker_prefix": "h_086",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "JRZE",
+        "FER",
+        "HONE",
+        "KEED",
+        "ZEAA",
+        "CVDX"
+      ]
+    },
+    "maxing_h068": {
+      "maker_prefix": "h_068",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MXGS",
+        "MXSPS",
+        "MXBD"
+      ]
+    },
+    "tma_55": {
+      "maker_prefix": "55",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "T28",
+        "TMA",
+        "AIKB"
+      ]
+    },
+    "alice_japan_53": {
+      "maker_prefix": "53",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "DV",
+        "DVAJ"
+      ]
+    },
+    "max_a_60": {
+      "maker_prefix": "60",
+      "channels": [
+        "mono_raw",
+        "digital_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "XV",
+        "SRXV",
+        "XVSR"
+      ]
+    },
+    "marlomedia_h1814": {
+      "maker_prefix": "h_1814",
+      "channels": [
+        "digital_padded",
+        "digital_legacy_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "NMSL"
+      ]
+    },
+    "doc_h1711": {
+      "maker_prefix": "h_1711",
+      "channels": [
+        "digital_padded"
+      ],
+      "prefixes": [
+        "MAAN",
+        "MFC",
+        "MFCS"
+      ]
+    },
+    "fetish_eye_h1440": {
+      "maker_prefix": "h_1440",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "FGAN"
+      ]
+    },
+    "maker_h_1495": {
+      "maker_prefix": "h_1495",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "BANK"
+      ]
+    },
+    "maker_143": {
+      "maker_prefix": "143",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "BRK"
+      ]
+    },
+    "maker_5433": {
+      "maker_prefix": "5433",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "BTHA"
+      ]
+    },
+    "maker_h_491": {
+      "maker_prefix": "h_491",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "CHUC",
+        "LOVE",
+        "NEOS",
+        "FWAY"
+      ],
+      "label_rewrite": {
+        "FWAY": "fwa"
+      }
+    },
+    "maker_h_090": {
+      "maker_prefix": "h_090",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "CRH"
+      ]
+    },
+    "maker_2": {
+      "maker_prefix": "2",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "CWM"
+      ]
+    },
+    "maker_5561": {
+      "maker_prefix": "5561",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "DOKI"
+      ]
+    },
+    "maker_36": {
+      "maker_prefix": "36",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "DOKS"
+      ]
+    },
+    "maker_49": {
+      "maker_prefix": "49",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "EKDV"
+      ]
+    },
+    "maker_direct_a": {
+      "maker_prefix": "",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "FJIN"
+      ],
+      "cid_suffix": "a"
+    },
+    "maker_h_1714": {
+      "maker_prefix": "h_1714",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "GRACE"
+      ]
+    },
+    "maker_59": {
+      "maker_prefix": "59",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "HEZ"
+      ]
+    },
+    "maker_h_1658": {
+      "maker_prefix": "h_1658",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "HNHU"
+      ]
+    },
+    "maker_h_066": {
+      "maker_prefix": "h_066",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "HTMS",
+        "RHTS"
+      ]
+    },
+    "maker_29": {
+      "maker_prefix": "29",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "HXAH"
+      ]
+    },
+    "maker_h_1472": {
+      "maker_prefix": "h_1472",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "INSTV",
+        "MAZO"
+      ]
+    },
+    "maker_h_687": {
+      "maker_prefix": "h_687",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "JBJB"
+      ]
+    },
+    "maker_h_094_e": {
+      "maker_prefix": "h_094",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "KTRA"
+      ],
+      "cid_suffix": "e"
+    },
+    "maker_h_1231": {
+      "maker_prefix": "h_1231",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "LD"
+      ]
+    },
+    "maker_301": {
+      "maker_prefix": "301",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MBDD"
+      ]
+    },
+    "maker_406": {
+      "maker_prefix": "406",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MBRAB"
+      ]
+    },
+    "maker_5050": {
+      "maker_prefix": "5050",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MBRBA",
+        "MBRBN"
+      ]
+    },
+    "maker_h_1240": {
+      "maker_prefix": "h_1240",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "MILK"
+      ]
+    },
+    "maker_h_706_b": {
+      "maker_prefix": "h_706",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "NAAC"
+      ],
+      "cid_suffix": "b"
+    },
+    "maker_h_067": {
+      "maker_prefix": "h_067",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "NATR"
+      ]
+    },
+    "maker_h_188": {
+      "maker_prefix": "h_188",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "NFDM"
+      ]
+    },
+    "maker_h_1757_e": {
+      "maker_prefix": "h_1757",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "OLM"
+      ],
+      "cid_suffix": "e"
+    },
+    "maker_h_706": {
+      "maker_prefix": "h_706",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "PRBYB"
+      ]
+    },
+    "maker_h_796": {
+      "maker_prefix": "h_796",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "SAN"
+      ]
+    },
+    "maker_h_1824": {
+      "maker_prefix": "h_1824",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "SBVD"
+      ]
+    },
+    "maker_15": {
+      "maker_prefix": "15",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "SEND"
+      ]
+    },
+    "maker_h_771": {
+      "maker_prefix": "h_771",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "TAMM"
+      ]
+    },
+    "maker_h_1072": {
+      "maker_prefix": "h_1072",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "TSX"
+      ]
+    },
+    "maker_h_720": {
+      "maker_prefix": "h_720",
+      "channels": [
+        "digital_padded",
+        "mono_raw",
+        "digital_legacy_padded",
+        "mono_padded"
+      ],
+      "prefixes": [
+        "ZEX"
+      ]
+    }
+  },
+  "fallback_maker_prefixes": [
+    "",
+    "1",
+    "118"
+  ],
+  "mgs_cover_templates": {
+    "EROFC": "https://image.mgstage.com/images/renaikanojo/546erofc/{digits}/pb_e_546erofc-{digits}.jpg",
+    "JAC": "https://image.mgstage.com/images/jackson/390jac/{digits}/pb_e_390jac-{digits}.jpg",
+    "MIUM": "https://image.mgstage.com/images/prestigepremium/300mium/{digits}/pb_e_300mium-{digits}.jpg",
+    "MAAN": "https://image.mgstage.com/images/prestigepremium/300maan/{digits}/pb_e_300maan-{digits}.jpg",
+    "NTK": "https://image.mgstage.com/images/prestigepremium/300ntk/{digits}/pb_e_300ntk-{digits}.jpg",
+    "LUXU": "https://image.mgstage.com/images/prestigepremium/luxu/{digits}/pb_e_259luxu-{digits}.jpg",
+    "GANA": "https://image.mgstage.com/images/prestigepremium/gana/{digits}/pb_e_200gana-{digits}.jpg",
+    "ARA": "https://image.mgstage.com/images/ara/261ara/{digits}/pb_e_261ara-{digits}.jpg",
+    "OREC": "https://image.mgstage.com/images/orec/230orec/{digits}/pb_e_230orec-{digits}.jpg"
+  },
+  "fallback_templates": {
+    "jav321_mgs_mium": "https://www.jav321.com/images/prestigepremium/300mium/{digits}/pb_e_300mium-{digits}.jpg",
+    "jav321_search_url": "https://www.jav321.com/search",
+    "jav321_mgs_luxu": "https://www.jav321.com/images/prestigepremium/luxu/{digits}/pb_e_259luxu-{digits}.jpg",
+    "jav321_mgs_gana": "https://www.jav321.com/images/prestigepremium/gana/{digits}/pb_e_200gana-{digits}.jpg",
+    "jav321_mgs_ara": "https://www.jav321.com/images/ara/261ara/{digits}/pb_e_261ara-{digits}.jpg",
+    "jav321_mgs_maan": "https://www.jav321.com/images/prestigepremium/300maan/{digits}/pb_e_300maan-{digits}.jpg"
+  }
+}
